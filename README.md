@@ -27,7 +27,8 @@ This project analyses accessibility to green space (parks) across the Mornington
 
 ## Results
 - Accessibility to green space is high across the peninsula, in contrast to more limited childcare accessibility found in a related analysis
-- Green space per capita is lowest in the northern, more densely populated areas, and highest in the southern, less populated areas
+- Many SA1s in the built-up coastal strips have little or no park area inside their boundaries, while several large southern SA1s have high per-capita values
+- A per-capita value of zero means there is no mapped park inside that SA1; residents may still have a park nearby, just across the boundary
 - A small number of SA1s show very high per-capita values due to large reserves combined with low population — the median (9.5 m²) is a more representative figure than the mean (285.5 m²)
 - 4 SA1s were excluded from the per-capita calculation due to missing population data (likely unpopulated or industrial areas) and appear uncoloured on the map
 
@@ -36,6 +37,7 @@ This project analyses accessibility to green space (parks) across the Mornington
 - Population is assumed to be evenly distributed within each SA1
 - Distance buffers are straight-line (Euclidean) and do not account for road networks or actual walking routes
 - Per-capita figures for SA1s with very low population and a large park can be misleadingly high
+- Only features tagged leisure=park were included, so some national parks, nature reserves and other open spaces may be missing
 
 ## Tools
 QGIS 3.44, QuickOSM plugin
